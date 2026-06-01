@@ -1,2 +1,7 @@
-# demo-construcciones-en-general
-Demo web para Construcciones En General — diseñada por eterlab.
+# Construcciones En General
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
